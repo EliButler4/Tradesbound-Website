@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkreact_fab_canvas=self.webpackChunkreact_fab_canvas||[]).push([[916],{6591:(a,c,s)=>{s.r(c),s.d(c,{default:()=>t});s(5043);const n=s.p+"static/media/404notFound2.86d2c58c8f7a4a88d002.png";var e=s(579);const t=()=>(0,e.jsx)("div",{className:"not-found-parent",children:(0,e.jsx)("img",{src:n,className:"not-found-child"})})}}]);
+//# sourceMappingURL=916.31586abe.chunk.js.map

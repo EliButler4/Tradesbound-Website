@@ -1,0 +1,1103 @@
+@media(max-width: 1699px) {
+  html {
+    font-size: 60.5%;
+  }
+
+  .back-links-main {
+    gap: 45px;
+  }
+
+  .main_btn.btn-primary,
+  .seconday_btn.btn-primary,
+  .delete_modal .seconday_btn.btn-primary {
+    padding: 1.2rem 3.3rem;
+
+  }
+
+  .loginupper-right {
+    width: 100%;
+    padding: 4.6rem 4.1rem;
+    background-color: #FFFFFF;
+    border-radius: 24px;
+    max-width: 513px;
+  }
+
+}
+
+@media(max-width: 1499px) {
+  html {
+    font-size: 59.2%;
+  }
+
+  .class-manage-li {
+    position: relative;
+    padding-top: 19px;
+    padding-bottom: 19px;
+  }
+
+  .upper-head-resume-show {
+    padding: 10rem 5rem 4.0rem 5rem;
+  }
+
+  .inner-name-dsc-resume h2 {
+    font-size: 4rem;
+    line-height: 7.037rem;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+  }
+
+  .inner-work-education h4 {
+
+    font-size: 2.5rem;
+  }
+
+  .experience-resume {
+    padding-top: 3rem;
+  }
+
+  .inner-work-education {
+    margin-bottom: 3rem;
+  }
+
+  .modal-resume .modal-dialog {
+    max-width: 1296px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .detail-resume-address p {
+    font-size: 2.009rem;
+    line-height: 3.019rem;
+    margin-bottom: 0;
+  }
+
+  .detail-resume-address p {
+    font-size: 1.709rem;
+  }
+
+  .comm_card_row .card {
+    padding: 2rem 2rem;
+  }
+
+  .comm_card_top_heading {
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+  }
+
+  .loginupper-right {
+    padding: 3.6rem 2.1rem;
+    border-radius: 24px;
+    max-width: 513px;
+  }
+
+  .comn-class-inputs input.form-control,
+  .comn-class-inputs textarea.form-control {
+    font-size: 1.4rem;
+    line-height: 2.4rem;
+    padding: 1.4rem 4.0rem 1.4rem 2.0rem;
+  }
+
+  .forgot-link {
+    font-size: 1.4rem;
+    line-height: 2.8rem;
+    letter-spacing: 0.02em;
+  }
+}
+
+@media(max-width: 1299px) {
+  .job-manage-employee {
+    padding-top: 3.5rem;
+    padding-bottom: 6rem;
+  }
+
+  .occupation-al {
+    width: 42%;
+    padding-left: 3rem;
+  }
+
+  .first-occup p {
+    font-size: 1.4rem;
+    line-height: 2.186rem;
+    width: 157px;
+  }
+
+  .name-deginaton h3 {
+    font-size: 2.0rem;
+
+  }
+
+  .skill_cst_li {
+    padding: 1.04rem 2.0rem;
+    font-size: 1.4rem;
+    line-height: 1.912rem;
+  }
+
+  .comn-outline-btn {
+    padding: 1.2rem 2.2rem;
+    font-size: 1.5rem;
+    line-height: 2.186rem;
+  }
+
+  .search-any-thing.form-control {
+    width: 54.6rem;
+  }
+
+  .first-banner h1 {
+    font-size: 4.6rem;
+    line-height: 6rem;
+    margin-bottom: 2.0rem;
+  }
+
+  .plateform-main .inner-overvie-text h3 {
+    font-size: 4.6rem;
+    line-height: 6rem;
+    margin-bottom: 2rem;
+  }
+
+}
+
+@media(max-width: 1199px) {
+  .last-photo-video {
+    gap: 38px;
+  }
+
+  .padd-comn {
+    padding: 1.3rem;
+  }
+
+  .last-photo-video {
+    gap: 27px;
+  }
+
+  .class-manage-li p {
+    font-size: 1.4rem;
+    line-height: 2.186rem;
+  }
+
+  select.select-comn-connec {
+    padding: 1.4rem 1.1rem;
+    font-size: 1.4rem;
+    line-height: 2.186rem;
+    max-width: 145px;
+  }
+
+  .inner-select-amin {
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .two_btns_combo {
+    flex-wrap: wrap;
+  }
+
+  .comm_card_row .card_content .discrp {
+    font-size: 1.4rem;
+    margin: 10px 0 14px 0;
+  }
+
+  .wrapper-main-card-carrer {
+    padding: 2rem;
+  }
+
+  .upper-icon-carrer {
+    width: 70px;
+    height: 70px;
+  }
+
+  .wrapper-main-card-carrer p {
+    font-size: 1.5rem;
+    line-height: 2.8rem;
+  }
+
+  .career-start {
+    padding: 6rem 0;
+  }
+
+  .head-main-jumb {
+    font-size: 3.5rem;
+    line-height: 4.147rem;
+    margin-bottom: 3.1rem;
+  }
+
+  .plateform-main .inner-overvie-text h3 {
+    font-size: 4.1rem;
+    line-height: 6rem;
+    margin-bottom: 2rem;
+  }
+
+  .faq-head-main {
+    font-size: 3.5rem;
+    line-height: 6.147rem;
+    margin-bottom: 3rem;
+  }
+
+  .comn-padd-amin-home {
+    padding-top: 9rem;
+    padding-bottom: 9rem;
+  }
+
+  .loginupper-right h2 {
+    font-size: 3rem;
+    line-height: 4.0rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .howItWork_col .discrp {
+    font-size: 1.4rem;
+    line-height: 2.2rem;
+  }
+
+  .howItWork_col .heading {
+    font-size: 2rem;
+    margin: 0px 0 10px 0;
+  }
+
+  .choose-plan .loginupper-right {
+    padding: 4.6rem 2.1rem;
+  }
+
+  .signup_page_row {
+    margin: 3.3rem 0 4rem 0 !important;
+  }
+
+  .comn-class-inputs {
+    margin-bottom: 20px;
+  }
+
+  .new-job-seker {
+    font-size: 1.6rem;
+    line-height: 2.4rem;
+    margin-top: 2.0rem;
+  }
+
+}
+
+
+@media(max-width:991px) {
+
+  .inner-name-dsc-resume h2 {
+    font-size: 3.0rem;
+    line-height: 5.037rem;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+  }
+
+  .inner-work-education h4 {
+    font-size: 2.2rem;
+    line-height: 2.5rem;
+  }
+
+  .page_top_head {
+    padding: 0 1rem 2rem;
+  }
+
+  .search-any-thing.form-control {
+    width: 23.6rem;
+  }
+
+  html {
+    font-size: 57.2%;
+  }
+
+  .back-links-main {
+    gap: 13px;
+  }
+
+  .total-conec {
+    font-size: 1.4rem;
+    line-height: 2.186rem;
+  }
+
+  .connection-left {
+    padding: 1.2rem 1.5rem;
+  }
+
+  .padd-comn {
+    padding: 1.3rem;
+  }
+
+  .last-photo-video {
+    gap: 9px;
+  }
+
+  .upper-btn-main-scg {
+    margin-top: 2.0rem;
+    row-gap: 18px;
+  }
+
+  .comm_page_layout {
+    padding: 4.5rem 3rem;
+  }
+
+  .main_btn.btn-primary,
+  .seconday_btn.btn-primary{
+    padding: 1.1rem 1.0rem;
+  }
+
+  .delete_modal .main_btn.btn-primary,
+  .delete_modal .seconday_btn.btn-primary{
+    padding: 1.1rem 2rem;
+  }
+
+  .profile-img .comn-class-inputs input.form-control {
+    padding: 1.1rem 1.0rem;
+  }
+
+  .inner-my-profile {
+    flex-wrap: wrap;
+    row-gap: 20px;
+  }
+
+  .occupation-al {
+    width: 100%;
+    padding-left: 0rem;
+  }
+
+  .first-banner p {
+    font-size: 2.0rem;
+    line-height: 3.5rem;
+
+    margin-bottom: 3rem;
+  }
+
+  .login-img-main {
+    position: relative;
+    padding-bottom: 53%;
+    width: 100%;
+  }
+
+  .upper-fig-main-login {
+    display: none;
+  }
+
+  .list_box ul {
+    display: flex;
+    gap: 1.4rem;
+    flex-direction: column;
+    margin: 2.5rem 0 5rem 0;
+  }
+
+  .cst_price_box .top_box {
+    padding: 1.7rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .cst_price_box .discrp {
+    font-size: 2.0rem;
+    line-height: 3.278rem;
+
+  }
+
+  .list_box ul li {
+    font-size: 1.5rem;
+    line-height: 2.459rem;
+    padding-left: 30px;
+  }
+
+  .employer_profile_head_box .occupation-al {
+    margin-top: 16px;
+  }
+
+  .employer_profile_head_box .name-deginaton button {
+    margin-top: 2rem !important;
+  }
+.dnone-mobile{
+  display: none;
+}
+.seconday_btn.btn-primary{
+  padding: 1.1rem 1.0rem;
+}
+.my-profile-left{
+  width: 100%;
+}
+.upper-head-resume-show {
+  padding: 11rem 2rem 4.0rem 2rem;
+}
+.two_btns_combo button{
+  max-width: 95px;
+  width: 100%;
+  justify-content: center;
+}
+.row-min-h {
+  align-items: flex-start;
+  margin-top: 5rem !important;
+}
+.my-profile-left .name-deginaton{
+  width:100%;
+}
+.tag-connec.inner-radio-btns {
+  width: max-content;
+}
+
+}
+
+@media(max-width:767px) {
+
+  .back-links-main {
+    gap: 11px;
+  }
+
+  .class-manage-li p {
+    font-size: 1.3rem;
+    line-height: 2.186rem;
+  }
+
+  .search-any-thing.form-control {
+    width: 100%;
+  }
+
+  .comn-outline-btn {
+    padding: 1.1rem 2.0rem;
+    font-size: 1.3rem;
+    line-height: 2.186rem;
+  }
+
+  .dropdowns-nav-admin {
+    gap: 12px;
+  }
+
+  .welcom-upper {
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    row-gap: 19px;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .logo-mainhead {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .navbar-job-seeker {
+    padding-top: 10px !important;
+    padding-bottom: 16px !important;
+  }
+
+  .back-links-main {
+    gap: 14px;
+  }
+
+  .profile-pic {
+    width: 147px;
+    height: 147px;
+    margin-bottom: 11px;
+  }
+
+  .occupation-al {
+    border-left: 0px solid #0000001A;
+  }
+
+  .padd-constrc {
+    padding-bottom: 3.6rem;
+    border-bottom: 1px solid #E8F2FF;
+    flex-direction: column;
+  }
+
+  .upper-recmnd {
+    gap: 4.0rem;
+  }
+
+  .my-profile-exp {
+    gap: 1.6rem;
+  }
+
+  .padd-constrc {
+    padding-bottom: 3.6rem;
+  }
+
+  .cst_input_formGroup {
+    margin-bottom: 2rem;
+  }
+
+  .comm_form_border_box {
+    padding: 3rem 2rem;
+  }
+
+  .first-banner h1 {
+    font-size: 4.3rem;
+    line-height: 6rem;
+    margin-bottom: 2.0rem;
+  }
+
+  .plateform-main .inner-overvie-text h3 {
+    font-size: 4.0rem;
+    line-height: 5rem;
+    margin-bottom: 2rem;
+  }
+
+  .inner-first-card-seeker p {
+    font-size: 1.6rem;
+    line-height: 3.0rem;
+    margin-bottom: 2rem;
+  }
+
+  .comn-padd-amin-home {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .faq-head-main {
+    font-size: 3.0rem;
+    line-height: 6.147rem;
+    margin-bottom: 2.0rem;
+  }
+
+  .inner-text-main-banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    padding-top: 3.0rem;
+    padding-bottom: 3.0rem;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .inner-login-mian {
+    height: 100%;
+  }
+
+  .employee-head-tabs {
+    /* width: 521px; */
+    overflow: auto;
+  }
+
+  .employee-head-tabs .back-links-main {
+    width: 739px;
+  }
+
+  .employer_profile_head_box .profile-pic {
+    width: 125px;
+    height: 125px;
+    margin-bottom: 2rem;
+  }
+
+  .employer_profile_head_box .profile-img-edit {
+    width: 126px;
+    height: 126px;
+  }
+
+  .employer_profile_head_box .cntnt_box {
+    padding: 0px 19px 19px 19px;
+  }
+
+  .setup-img {
+    position: relative;
+    padding-bottom: 54%;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 20px;
+  }
+  .inner-radio-btns {
+      width: auto;
+  }
+  .cst_subs_plans_row {
+    margin: 3rem auto 0 !important;
+}
+
+}
+
+@media(max-width:525px) {
+  .job-plumb-upper {
+    padding: 2rem;
+    margin-bottom: 3.0rem;
+  }
+
+  .job-plumb-upper .right-name .numb-disc-plum {
+    font-size: 1.4rem;
+    line-height: 2.7rem;
+    margin-bottom: 1.0rem;
+  }
+
+  .search-main-head {
+    width: 100%;
+  }
+
+  .search-any-thing.form-control {
+    width: 100%;
+  }
+
+  .dropdowns-nav-admin {
+    gap: 12px;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .class-manage-li {
+    position: relative;
+    padding-top: 13px;
+    padding-bottom: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .class-manage-li img {
+    height: 24px;
+    object-fit: none;
+  }
+
+  .back-links-main {
+    gap: 4px;
+  }
+
+  .welcom-upper {
+    row-gap: 11px;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .connection_tabs .nav-link {
+    font-size: 1.3rem;
+    padding: 0 0 0.5rem;
+  }
+
+  .comm_form_border_box {
+    padding: 1.5rem 1.3rem;
+  }
+
+  .comm_page_layout {
+    padding: 2.5rem 1rem;
+  }
+
+  .upper-head-resume-show {
+    padding: 5rem 2rem 2rem 2rem;
+  }
+
+  .inner-name-dsc-resume h2 {
+    font-size: 2.4rem;
+    line-height: 3.037rem;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+  }
+
+  .detail-resume-address {
+    width: 21rem;
+  }
+
+  .btn-clode button {
+    font-size: 15px;
+    position: absolute;
+    right: 23px;
+    top: 18px;
+  }
+
+  .head-wrapper-resume {
+    padding-bottom: 1rem;
+  }
+
+  .inner-work-education h4 {
+    font-size: 2.0rem;
+    line-height: 2.5rem;
+  }
+
+  .experience-resume {
+    padding-top: 2rem;
+  }
+
+  .inner-work-education h4 {
+    font-size: 2.0rem;
+    line-height: 2.5rem;
+    margin-bottom: 5px;
+  }
+
+  .inner-work-education {
+    margin-bottom: 2rem;
+  }
+
+  .page_top_head .page_heading {
+    font-size: 2.2rem;
+    line-height: 3.278rem;
+    margin-bottom: 1rem;
+  }
+
+  .comm_sub_heading {
+    font-size: 2.2rem;
+    line-height: 3.278rem;
+    margin-bottom: 1rem;
+  }
+
+  .img-sec p {
+    font-size: 12px;
+    line-height: 21px;
+  }
+
+  .upper-btn-main-scg {
+    margin-top: 2.0rem;
+    row-gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .footer_links_ul {
+    column-gap: 2.5rem;
+    row-gap: 2rem;
+    margin-bottom: 0;
+  }
+
+  .footer_upper_sec {
+    padding: 3rem 0;
+    text-align: center;
+  }
+
+  .copy_right_sec {
+    padding: 2rem 1rem;
+  }
+
+  .footer_discrp {
+    font-size: 1.4rem;
+    line-height: 2.7rem;
+    margin: 1.5rem auto 2rem auto;
+    max-width: 967px;
+  }
+
+  .head-main-jumb {
+    font-size: 3.0rem;
+    line-height: 4.147rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .wrapper-main-card-carrer h3 {
+    color: var(--black-color);
+    font-size: 2.2rem;
+    font-weight: 600;
+    line-height: 3.278rem;
+    text-align: center;
+    margin-bottom: 1.2rem;
+  }
+
+  .first-banner h1 {
+    font-size: 4.1rem;
+    line-height: 6rem;
+    margin-bottom: 2.0rem;
+  }
+
+  .btn-primary.buttn-comn-home-page {
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 2.186rem;
+    text-align: center;
+    padding: 1.2rem;
+    max-width: 15.9rem;
+  }
+
+  .over-view-img {
+    position: relative;
+    border-radius: 25px;
+    margin-right: 0rem !important;
+    padding-bottom: 94%;
+  }
+
+  .employee-head-tabs {
+    /* width: 521px; */
+    overflow: auto;
+  }
+
+  .employee-head-tabs .back-links-main {
+    width: 521px;
+  }
+
+  .profesion-summery h3 {
+    font-size: 2.0rem;
+    line-height: 30.78px;
+    padding-bottom: 1.5rem;
+  }
+
+  .connection_tabs {
+    border: 0 !important;
+    gap: 2rem;
+  }
+
+  .about-job-head-pumb H3 {
+    font-size: 1.5rem;
+  }
+
+  .about-job-head-pumb {
+    padding-top: 3rem;
+    padding-bottom: 3.0rem;
+  }
+
+  .profile-pic {
+    width: 102px;
+    height: 102px;
+    margin-bottom: 11px;
+  }
+
+  .employer_profile_head_box .profile-img-edit {
+    width: 88px;
+    height: 88px;
+  }
+
+  .emplopyer_profile_tabs {
+    margin: 2rem 0;
+  }
+  .profile-img-edit {
+    width: 90px;
+    height: 90px;
+    border-radius: 12px;
+    /* border: 5px solid; */
+    overflow: hidden;
+    flex: none;
+}
+.two_btns_combo button{
+  max-width: 95px;
+  width: 100%;
+  justify-content: center;
+}
+.signup_page_row {
+  flex-direction:column
+}
+.signup_page_row .howItWork_col {
+  width: 100%;
+}
+.cst_myconnect_slec_row select.select-comn-connec {
+  max-width: 100%;
+}
+.tag-connec.inner-radio-btns {
+  width: auto;
+}
+
+
+
+}
+
+@media(max-width:425px) {
+
+  .last-photo-video {
+    gap: 9px;
+    flex-wrap: wrap;
+    row-gap: 15px;
+  }
+
+  .upper-profle-text-area {
+    gap: 16px;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .footer_links_ul {
+    column-gap: 2.5rem;
+    row-gap: 1rem;
+    margin-bottom: 0;
+    flex-wrap: wrap;
+  }
+
+  .copy_right_sec {
+    padding: 2rem 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .inner-like-comnt {
+    align-items: center;
+    gap: 10px;
+  }
+
+  .like-main {
+    align-items: center;
+    gap: 6px;
+  }
+
+  .class-manage-li p {
+    font-size: 1.2rem;
+    line-height: 2.186rem;
+    text-align: center;
+  }
+
+  .class-manage-li svg {
+    font-size: 17px;
+    color: var(--maincolor);
+  }
+
+  .class-manage-li img {
+    height: 17px;
+  }
+
+  .page_top_head .page_heading {
+    font-size: 2.0rem;
+    line-height: 3.278rem;
+    margin-bottom: 1rem;
+  }
+
+  .input-comn-cls.form-control,
+  .cst_input_formGroup .form-select {
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.912rem;
+    text-align: left;
+    padding: 1.5rem;
+    border: 1.5px solid #E8F2FF;
+    background-color: #FCFDFF;
+    color: #111;
+    border-radius: 1rem;
+    height: 5.1rem;
+  }
+
+  .cst_input_formGroup {
+    margin-bottom: 1.2rem;
+  }
+
+  .modal-resume .modal-dialog {
+    padding-left: 0px;
+    padding-right: 1px;
+  }
+
+  .detail-resume-address {
+    width: 100%;
+  }
+
+  .head-wrapper-resume {
+    padding-bottom: 1rem;
+    flex-wrap: wrap;
+    row-gap: 20px;
+  }
+
+  .date-location h5 {
+    font-size: 1.4rem;
+    line-height: 3.019rem;
+    text-align: left;
+    margin-bottom: 0;
+  }
+
+  .date-location p {
+    font-size: 1.3rem;
+    line-height: 3.019rem;
+    text-align: left;
+    margin-bottom: 0;
+  }
+
+  .detail-resume-address p {
+    text-align: left;
+  }
+
+  select.select-comn-connec {
+    padding: 1.2rem 1.0rem;
+    font-size: 1.3rem;
+    line-height: 2.186rem;
+    max-width: 128px;
+  }
+
+  .first-occup p {
+    font-size: 1.4rem;
+    line-height: 2.186rem;
+    width: 133px;
+  }
+
+  .name-deginaton h3 {
+    font-size: 1.7rem;
+  }
+
+  .upper-recmnd {
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .profesion-summery h3 {
+    font-size: 2.0rem;
+    line-height: 22.78px;
+    padding-bottom: 1.0rem;
+  }
+
+  .comm_form_border_box.padd-custm-main {
+    padding: 1.3rem;
+  }
+
+  .btn-home-head {
+    gap: 1.4rem;
+  }
+
+  .first-banner h1 {
+    font-size: 3.1rem;
+    line-height: 5rem;
+    margin-bottom: 2.0rem;
+  }
+
+  .inner-wrap-home {
+    gap: 14px;
+  }
+
+  .para-main-over {
+    font-size: 1.7rem;
+    font-weight: 400;
+    line-height: 3.4rem;
+    text-align: left;
+    color: #333333;
+    margin-bottom: 2.0rem;
+  }
+
+  .head-main-jumb {
+    font-size: 2.5rem;
+    line-height: 4.147rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .faq-head-main {
+    font-size: 2.5rem;
+    line-height: 4.147rem;
+    margin-bottom: 2.0rem;
+  }
+
+  .loginupper-right {
+    padding: 3.6rem 1.1rem;
+    border-radius: 24px;
+    max-width: 513px;
+  }
+
+  .comm_layout {
+    margin: 3.5rem 0 5rem 0;
+  }
+
+  .upper-cancel-save {
+    gap: 16px;
+  }
+
+  .comm_inner_form_btn.btn-primary {
+    font-size: 1.4rem;
+    line-height: 21.86px;
+    padding: 1.3rem;
+  }
+
+  .profesion-summery h3 {
+    font-size: 1.6rem;
+    line-height: 22.78px;
+    padding-bottom: 1.0rem;
+  }
+
+  .preview-img-setup {
+    position: relative;
+    padding-bottom: 40%;
+    max-width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+  }
+
+  .setup-img {
+    position: relative;
+    padding-bottom: 52%;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 15px;
+  }
+  .upper-cancel-save .main_btn.btn-primary {
+    max-width: max-content;
+    width: 100%;
+    justify-content: center;
+  }
+  .experience-resume .upper-cancel-save .main_btn.btn-primary{
+    max-width: 100%;
+  }
+  .connection_tabs {
+    border: 0 !important;
+    gap: 2rem;
+    width: 400px;
+    height: 100%;
+}
+.connection_tabs .nav-link {
+  font-size: 1.5rem;
+  padding: 0 0 0.5rem;
+}
+
+}
+
+@media(max-width:320px) {}

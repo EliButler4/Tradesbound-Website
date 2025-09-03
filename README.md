@@ -1,2 +1,2 @@
-# Tradesbound-Website
-Tradesbound Website Code from Deftsoft
+# Custom LMS development School admin
+
